@@ -218,7 +218,7 @@ header {
 
     background: var(--soft-brown);
 
-    border-radius: 220px 220px 20px 20px;
+    border-radius: 50%;
 
     overflow: hidden;
 
